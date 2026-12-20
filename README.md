@@ -1,6 +1,11 @@
 # Usage & Billing System for a Resource
 
-A simple, modular **Resource Usage & Billing System** built with **Node.js** (pure built-in `http` server, Model–Controller–Route pattern), **MongoDB (Mongoose)**, and a **React** dashboard UI.
+A simple, modular **Resource Usage & Billing System** built with **Node.js**, **MongoDB (Mongoose)**, and **React**.
+
+### Tech Stack
+- **Backend:** Node.js (built-in `http` module, Model–Controller–Route pattern, no Express)
+- **Database:** MongoDB with Mongoose
+- **Frontend:** React + Vite + Custom CSS (no external UI library)
 
 ---
 
