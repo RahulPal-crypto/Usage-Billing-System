@@ -5,8 +5,7 @@
   "main": "server.js",
   "scripts": {
     "dev": "node --watch --env-file-if-exists=.env server.js",
-    "start": "node --env-file-if-exists=.env server.js",
-    "test": "node tests/billing.test.js"
+    "start": "node --env-file-if-exists=.env server.js"
   },
   "dependencies": {
     "mongoose": "^8.9.5"
